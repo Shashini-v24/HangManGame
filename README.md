@@ -1,2 +1,0 @@
-# HangManGame
-hangman game
